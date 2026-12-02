@@ -730,3 +730,158 @@ Day 7 focused on completing the frontend/backend integration and connecting the 
 - Improve dashboard visualizations and prediction displays.
 - Perform additional testing with real-world data.
 - Optimize model performance based on evaluation results.
+
+
+## 📅 Day 10 — FastAPI Backend and React Frontend Structure
+
+**Project:** TerraSpectra-AI  
+**Role:** Backend & Frontend Development  
+**Phase:** Software Development and API Integration  
+**Status:** Initial Structure and Mock API Setup
+
+### 1. Objective
+
+The main objective of Day 10 was to establish the software architecture for the TerraSpectra-AI project by setting up the FastAPI backend, defining Pydantic schemas, creating basic API endpoints, and organizing the React frontend.
+
+Mock prediction responses were used to support frontend development until the actual machine learning model becomes available for integration.
+
+### 2. Tasks Completed
+
+- Established the initial FastAPI backend project structure.
+- Created separate modules for API routes, schemas, and application configuration.
+- Implemented Pydantic schemas for validating incoming prediction requests.
+- Created basic API endpoints for health monitoring and prediction requests.
+- Prepared a mock prediction response for frontend testing.
+- Initialized the React frontend project structure.
+- Organized frontend components and service files for API communication.
+- Prepared the frontend to display prediction results and model information.
+- Maintained separation between backend API logic and frontend UI components.
+
+### 3. FastAPI Backend Structure
+
+The backend was organized into modular components to improve maintainability and future model integration.
+
+**Proposed directory structure:**
+
+```text
+backend/
+│
+├── app/
+│   ├── main.py
+│   ├── schemas.py
+│   ├── config.py
+│   │
+│   ├── routes/
+│   │   ├── health.py
+│   │   └── predict.py
+│   │
+│   └── services/
+│       └── prediction_service.py
+│
+├── requirements.txt
+└── README.md
+```
+
+**Backend components:**
+
+- `main.py` – Initializes the FastAPI application.
+- `schemas.py` – Defines Pydantic request and response models.
+- `config.py` – Manages application configuration.
+- `health.py` – Handles API health-check requests.
+- `predict.py` – Handles prediction API requests.
+- `prediction_service.py` – Contains the prediction service logic and temporary mock responses.
+
+### 4. API Endpoints
+
+The following basic endpoints were prepared:
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/health` | Check backend status |
+| POST | `/predict` | Process prediction requests |
+
+**Health Check Response:**
+
+```json
+{
+  "status": "healthy",
+  "message": "TerraSpectra API is running"
+}
+```
+
+**Mock Prediction Response:**
+
+```json
+{
+  "disease": "Leaf Blight",
+  "prediction": "Mock Prediction",
+  "confidence": 0.92,
+  "risk_level": "High",
+  "model_status": "Not Integrated"
+}
+```
+
+*Note: The prediction values above are illustrative mock data, not actual model predictions or validated confidence scores.*
+
+### 5. Pydantic Schema Implementation
+
+Pydantic schemas were planned to validate API input and standardize output formats.
+
+**Request Schema:**
+- Sample identifier
+- Spectral reflectance values
+- Input data validation
+
+**Response Schema:**
+- Predicted disease category
+- Prediction status
+- Confidence field
+- Risk classification
+- Model integration status
+
+This provides a consistent data exchange format between the React frontend and FastAPI backend.
+
+### 6. React Frontend Structure
+
+The React application was organized into reusable components to support future dashboard development.
+
+**Proposed directory structure:**
+
+```text
+frontend/
+│
+├── src/
+│   ├── components/
+│   │   ├── Dashboard.jsx
+│   │   ├── PredictionCard.jsx
+│   │   └── SpectralChart.jsx
+│   │
+│   ├── pages/
+│   │   └── Home.jsx
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+└── index.html
+```
+
+**Frontend responsibilities:**
+
+- Organize the main dashboard layout.
+- Display disease prediction information.
+- Prepare reusable prediction result components.
+- Establish API communication with FastAPI.
+- Prepare spectral visualization components.
+- Display mock results during backend development.
+
+### 7. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend development |
+| FastAPI | REST API development |
+| Pydantic |
