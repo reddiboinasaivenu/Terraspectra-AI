@@ -885,3 +885,159 @@ frontend/
 | Python | Backend development |
 | FastAPI | REST API development |
 | Pydantic |
+
+
+# TerraSpectra-AI
+### Explainable Spectral Intelligence for Wheat Disease Detection
+
+TerraSpectra-AI is a smart agriculture project that explores wheat disease and crop-health analysis using hyperspectral imaging and Artificial Intelligence (AI).
+
+The project combines hyperspectral data analysis, a FastAPI backend, and a React frontend dashboard to make wheat-leaf spectral information easier to visualize and interpret.
+
+**Developer Role:** Frontend & Backend Developer  
+**Developer:** Sai Venu Reddiboina  
+**Technologies:** React.js, JavaScript, Python, FastAPI, REST API
+
+---
+
+## Project Overview
+
+The main objective of TerraSpectra-AI is to explore how VNIR/SWIR hyperspectral information can help identify changes in wheat-leaf conditions.
+
+The platform provides a dashboard for exploring sample datasets, SWIR image visualization, leaf coordinates, spectral graphs, and AI prediction results when model integration is available.
+
+## Technology Stack
+
+### Frontend Development
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Responsive UI Design
+- Data Visualization
+
+### Backend Development
+- Python
+- FastAPI
+- REST APIs
+- Pydantic
+- Data Validation
+- Error Handling
+
+---
+
+## Frontend Development
+
+The frontend is designed to provide a simple and user-friendly dashboard for exploring hyperspectral data.
+
+### Dashboard Modules
+- **Dashboard Overview:** Displays project information and analysis summaries.
+- **Dataset Overview:** Provides information about available sample datasets.
+- **SWIR Image Visualization:** Displays hyperspectral SWIR sample images.
+- **Leaf Coordinate Verification:** Displays leaf coordinates for inspection.
+- **Spectral Analysis:** Provides spectral curves and wavelength visualization.
+- **Prediction Results:** Designed to display model predictions and confidence values when available.
+- **Explainable AI:** Prepared for displaying important spectral bands and model explanations after integration.
+
+## Backend Development
+
+The backend is developed using Python and FastAPI to provide structured REST API services.
+
+### Backend Modules
+- FastAPI application setup and configuration.
+- Health-check endpoint (`GET /health`).
+- Prediction endpoint structure (`POST /predict`).
+- Pydantic schemas for request and response validation.
+- Input data validation.
+- API error handling and structured responses.
+- Preparation for trained AI model integration.
+- Future support for batch prediction processing.
+
+## System Architecture
+
+```text
+       Hyperspectral Dataset
+                |
+                v
+       React Frontend Dashboard
+                |
+                v
+          FastAPI Backend
+                |
+         Input Validation
+                |
+                v
+        AI Model Integration
+                |
+                v
+        Prediction Results
+                |
+                v
+       Dashboard Visualization
+```
+
+---
+
+## Day 11 – Frontend & Backend Development
+
+**Role:** Frontend and Backend Developer
+
+### Tasks and Development Activities
+
+1. Continued development of the TerraSpectra-AI frontend dashboard.
+2. Organized dashboard sections for dataset information and spectral visualization.
+3. Worked on integrating frontend components with backend API services.
+4. Reviewed the FastAPI backend structure and API communication workflow.
+5. Prepared request and response schemas for prediction API integration.
+6. Focused on input validation and API error-handling requirements.
+7. Reviewed the workflow for connecting the AI model with the prediction endpoint.
+8. Maintained a modular project structure for future development.
+
+### Technical Progress
+
+- React dashboard development.
+- FastAPI backend architecture.
+- REST API communication planning.
+- Prediction endpoint preparation.
+- Dataset visualization workflow.
+- AI model integration readiness.
+
+### Current Project Status
+
+The frontend and backend software components are being developed to support the hyperspectral analysis workflow. Real AI model integration and scientific validation remain dependent on the trained model and evaluation results.
+
+---
+
+## Future Development
+
+- Complete frontend and backend integration.
+- Connect the trained machine learning model.
+- Implement real-time prediction using validated model outputs.
+- Add batch processing for multiple spectral samples.
+- Integrate explainable AI and spectral band importance.
+- Improve dashboard performance and responsiveness.
+- Perform API and end-to-end testing.
+- Add geospatial visualization when properly georeferenced data becomes available.
+
+## Project Limitations
+
+- Current sample data focuses on controlled wheat-leaf hyperspectral measurements.
+- Model performance metrics must be established through proper evaluation.
+- Early disease detection capabilities require experimental validation.
+- Field-level maps require verified GPS coordinates and georeferenced datasets.
+- Demonstration or mock predictions must not be treated as validated AI results.
+
+---
+
+## Developer Information
+
+**Name:** Sai Venu Reddiboina  
+**Department:** Computer Science and Engineering  
+**Role:** Frontend & Backend Developer  
+**Project:** TerraSpectra-AI
+
+### Conclusion
+
+TerraSpectra-AI aims to connect hyperspectral data analysis with an interactive web platform. My responsibility is to develop the frontend dashboard and backend API services, creating a structured software foundation for future AI model integration and explainable wheat disease analysis.
+
+**Turning Hyperspectral Data into Explainable Agricultural Intelligence.**
