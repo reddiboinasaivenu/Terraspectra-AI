@@ -1041,3 +1041,52 @@ The frontend and backend software components are being developed to support the 
 TerraSpectra-AI aims to connect hyperspectral data analysis with an interactive web platform. My responsibility is to develop the frontend dashboard and backend API services, creating a structured software foundation for future AI model integration and explainable wheat disease analysis.
 
 **Turning Hyperspectral Data into Explainable Agricultural Intelligence.**
+
+
+## Day 12 – Frontend Development and Dashboard Design
+
+### Objective
+To develop the frontend interface of TerraSpectra-AI using React.js and design an interactive dashboard for wheat disease detection, spectral visualization, and machine learning model results.
+
+### Tasks and Implementation
+
+**1. React Project Setup**
+- Set up the React.js frontend development environment.
+- Organized the frontend project structure.
+- Created reusable components for dashboard development.
+- Prepared the application for backend API integration.
+
+**2. Dashboard Layout Design**
+- Designed the main TerraSpectra-AI dashboard.
+- Created a user-friendly interface for smart farming and wheat crop monitoring.
+- Organized different dashboard sections for data visualization and prediction information.
+- Prepared a responsive dashboard layout.
+
+**3. Disease Prediction Results**
+- Created components for displaying wheat disease prediction information.
+- Designed result cards for disease classification.
+- Prepared sections to display prediction status and confidence values.
+- Structured the interface to receive prediction responses from the FastAPI backend.
+
+**4. Spectral Graph Visualization**
+- Added a dedicated section for spectral graph visualization.
+- Prepared graph layouts for wavelength and reflectance values.
+- Designed visualization areas to understand spectral patterns in wheat leaf samples.
+- Prepared the interface for hyperspectral dataset integration.
+
+**5. Machine Learning Model Results**
+- Designed a separate dashboard section for model results.
+- Prepared result panels for model evaluation metrics.
+- Organized visualization areas for accuracy, precision, recall, and F1-score.
+- Prepared the frontend for future explainable AI integration.
+
+### Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Components
+- FastAPI (backend integration)
+
+### Expected Deliverables
+- React-based
