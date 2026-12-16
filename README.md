@@ -1089,4 +1089,120 @@ To develop the frontend interface of TerraSpectra-AI using React.js and design a
 - FastAPI (backend integration)
 
 ### Expected Deliverables
-- React-based
+- React-basedgit 
+
+
+# 🌾 TerraSpectra-AI
+### Explainable Spectral Intelligence for Wheat Disease Detection
+
+TerraSpectra-AI is a smart agriculture project designed to support wheat disease detection and crop-health monitoring using hyperspectral imaging and Artificial Intelligence.
+
+The project analyzes VNIR/SWIR spectral information to explore differences in wheat leaf conditions and provides a web-based dashboard for visualizing spectral data and prediction results.
+
+## 🚀 Day 13 – FastAPI Backend Development
+
+### 1. Objective
+
+The main objective of Day 13 was to develop and establish the FastAPI backend application for TerraSpectra-AI.
+
+The backend provides REST API endpoints for health monitoring, prediction requests, input validation, and future integration with the trained machine learning model.
+
+### 2. Tasks and Development Activities
+
+**FastAPI Application Setup**
+- Created the FastAPI backend application.
+- Configured the application entry point.
+- Prepared the backend environment and dependencies.
+- Verified that the application starts correctly.
+
+**Health Check API**
+- Implemented a `GET /health` endpoint.
+- Added a simple status response to verify backend availability.
+- Prepared the endpoint for application health monitoring.
+
+**Pydantic Schema Development**
+- Created `schemas.py` for request and response validation.
+- Defined structured input and output formats.
+- Used Pydantic models to maintain consistent API communication.
+
+**Prediction API Development**
+- Prepared a `POST /predict` endpoint.
+- Implemented an initial sample/mock prediction response.
+- Structured the response for future machine learning model integration.
+- Ensured that mock predictions are clearly identified as demonstration outputs.
+
+**Input Validation and Error Handling**
+- Added validation for incoming prediction data.
+- Prepared understandable error responses for invalid inputs.
+- Improved API reliability and consistency.
+
+### 3. API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | Checks backend status |
+| POST | `/predict` | Processes prediction requests |
+
+### 4. Technologies Used
+
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- REST API
+- JSON
+
+### 5. Backend Project Structure
+
+```text
+backend/
+│
+├── main.py
+├── schemas.py
+├── requirements.txt
+│
+└── README.md
+```
+
+### 6. API Testing
+
+The backend endpoints can be tested using FastAPI Swagger UI.
+
+**Swagger Documentation:**
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+**Health Check:**
+
+```http
+GET /health
+```
+
+**Prediction Request:**
+
+```http
+POST /predict
+```
+
+### 7. Future Model Integration
+
+The prediction endpoint is being prepared for integration with Sanjana's trained machine learning model.
+
+The planned integration includes:
+
+- Connecting the trained wheat disease detection model.
+- Passing validated spectral input data to the model.
+- Receiving prediction results in the agreed output format.
+- Returning prediction labels and confidence values when supported by the model.
+- Connecting backend prediction results with the React dashboard.
+
+### 8. Current Development Status
+
+- FastAPI backend application structure prepared.
+- Health-check endpoint planned/implemented.
+- Pydantic request and response schemas prepared.
+- Prediction endpoint prepared with demonstration output.
+- Input validation and error handling addressed.
+- Real model integration remains a subsequent development
