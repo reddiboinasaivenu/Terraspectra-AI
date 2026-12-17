@@ -1206,3 +1206,32 @@ The planned integration includes:
 - Prediction endpoint prepared with demonstration output.
 - Input validation and error handling addressed.
 - Real model integration remains a subsequent development
+
+
+## Day 14 — FastAPI Backend Development and API Validation
+
+### Objective
+To develop and validate the TerraSpectra-AI backend using FastAPI, establish structured API communication, and prepare the prediction endpoint for future machine learning model integration.
+
+### Tasks and Development Activities
+
+#### 1. FastAPI Application Setup
+- Created the FastAPI backend application.
+- Configured the main application entry point.
+- Prepared the backend environment and required dependencies.
+- Verified that the application starts successfully.
+
+#### 2. Health Check API
+- Implemented a `GET /health` endpoint.
+- Added a status response to verify backend availability.
+- Prepared the endpoint for monitoring application health.
+
+#### 3. Pydantic Schema Development
+- Created `schemas.py` to manage request and response validation.
+- Defined structured input and output formats.
+- Used Pydantic models to maintain consistent communication between the frontend and backend.
+
+#### 4. Prediction API Development
+- Prepared a `POST /predict` endpoint.
+- Implemented an initial sample/mock prediction response.
+- Structured the API response
