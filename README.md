@@ -1235,3 +1235,62 @@ To develop and validate the TerraSpectra-AI backend using FastAPI, establish str
 - Prepared a `POST /predict` endpoint.
 - Implemented an initial sample/mock prediction response.
 - Structured the API response
+
+
+# TerraSpectra-AI – Day 15 Development Report
+
+## Tasks and Development Activities
+
+### 1. FastAPI Application Setup
+
+- Created the FastAPI backend application.
+- Configured the main application entry point.
+- Prepared the backend environment and required dependencies.
+- Verified that the application starts successfully.
+
+### 2. Health Check API
+
+- Implemented a `GET /health` endpoint.
+- Added a status response to verify backend availability.
+- Prepared the endpoint for monitoring application health.
+- Verified backend availability through the health check API.
+
+### 3. Pydantic Schema Development
+
+- Created Pydantic models for structured data validation.
+- Defined request and response data structures.
+- Added validation rules to ensure that incoming API data follows the expected format.
+- Prepared consistent data structures for frontend and backend communication.
+- Established a foundation for future wheat disease prediction API integration.
+
+### 4. Backend Integration Preparation
+
+- Organized the backend application structure.
+- Prepared the API layer for future prediction functionality.
+- Planned integration between FastAPI and the React frontend.
+- Kept the backend ready for integration with the trained machine learning model.
+
+## Technologies Used
+
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- REST API
+- JSON
+
+## Day 15 Outcome
+
+- Successfully established the FastAPI backend application.
+- Implemented the health check API.
+- Prepared structured data validation using Pydantic.
+- Established the foundation for future prediction API development and frontend integration.
+
+## Next Steps
+
+- Complete prediction API development.
+- Integrate the trained wheat disease detection model.
+- Connect the React frontend with FastAPI.
+- Test API requests and responses using sample hyperspectral data.
+
+**Note:** Prediction functionality and machine learning integration are future development steps; mock or sample outputs should not be presented as actual model predictions.
