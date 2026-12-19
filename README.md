@@ -1353,3 +1353,53 @@ To develop and validate the TerraSpectra-AI backend using FastAPI, establish str
 - Test API requests and responses using sample hyperspectral data.
 
 **Note:** Prediction functionality and machine learning integration are future development steps; mock or sample outputs should not be presented as actual model predictions.
+
+
+## Day 16 – FastAPI Backend Development
+
+### TerraSpectra-AI Tasks and Development Activities
+
+#### 1. FastAPI Application Setup
+
+- Created the FastAPI backend application.
+- Configured the main application entry point.
+- Prepared the backend environment and required dependencies.
+- Verified that the application starts successfully.
+
+#### 2. Health Check API
+
+- Implemented a `GET /health` endpoint.
+- Added a status response to verify backend availability.
+- Prepared the endpoint for monitoring application health.
+
+#### 3. Pydantic Schema Development
+
+- Defined request and response data models using Pydantic.
+- Added input validation for structured API requests.
+- Prepared schemas for future disease prediction functionality.
+- Established consistent data formats for frontend and backend communication.
+
+#### 4. Prediction API Development
+
+- Prepared the `POST /predict` endpoint.
+- Designed mock prediction responses for initial testing.
+- Prepared the endpoint for future machine learning model integration.
+- Included input validation and error-handling requirements.
+
+#### 5. API Testing and Validation
+
+- Prepared API testing using Swagger UI.
+- Checked expected request and response formats.
+- Planned validation for missing and invalid input data.
+
+### Technologies Used
+
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- REST API
+- Swagger UI
+- JSON
+
+### Day 16 Development
