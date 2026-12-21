@@ -443,7 +443,8 @@ Backend API preparation, frontend dashboard development, mock prediction testing
 ## Day 5 — GIS Integration Planning and Dashboard Development
 
 ### Objective
-To prepare the TerraSpectra-AI application for future GIS integration by developing an API and dashboard that can support hyperspectral sample data, mock coordinates, and visualization components without assuming that geospatial data is already available.
+To prepare the TerraSpectra-AI application for future GIS integration by developi
+ng an API and dashboard that can support hyperspectral sample data, mock coordinates, and visualization components without assuming that geospatial data is already available.
 
 ### Work Completed
 
@@ -1403,3 +1404,57 @@ To develop and validate the TerraSpectra-AI backend using FastAPI, establish str
 - JSON
 
 ### Day 16 Development
+
+
+<<<<<<< HEAD
+# 🌱 TerraSpectra-AI
+
+### Explainable Spectral Intelligence for Wheat Disease Detection
+
+**Turning Hyperspectral Data into Explainable Agricultural Intelligence**
+
+---
+
+## 📌 Project Overview
+
+TerraSpectra-AI is an AI-powered precision agriculture platform designed to detect fungal diseases and physiological stress in wheat crops using hyperspectral imaging and machine learning.
+
+Unlike conventional RGB imaging techniques, which mainly capture visible colour changes, TerraSpectra-AI analyzes spectral information across Visible and Near-Infrared (VNIR) and Short-Wave Infrared (SWIR) wavelengths to identify subtle changes in crop reflectance.
+
+The platform aims to support early disease detection, crop health monitoring, and explainable AI-based agricultural decision-making.
+
+## 📅 Day 1 — Backend Development and FastAPI Setup
+
+**Role:** Backend Developer
+
+**Focus Area:** Backend Architecture and API Development
+
+### 1. Objectives
+
+The primary objective of Day 1 was to establish the backend foundation of TerraSpectra-AI using FastAPI. The work focused on preparing the application structure, defining API schemas, developing basic endpoints, and creating a foundation for future machine-learning model integration.
+
+### 2. Tasks Planned
+
+- **FastAPI Project Setup**
+  - Initialize the backend project using Python and FastAPI.
+  - Configure the application entry point.
+  - Set up the required dependencies.
+  - Configure Uvicorn for running the backend server.
+
+- **API Structure and Schemas**
+  - Design a modular backend architecture.
+  - Organize API routes and application modules.
+  - Create Pydantic schemas for request and response validation.
+  - Define structured data formats for API communication.
+
+- **Basic API Endpoints**
+  - Develop initial REST API endpoints.
+  - Configure HTTP request and response handling.
+  - Prepare health-check and application-status endpoints.
+  - Establish consistent JSON responses.
+
+- **Future Model Prediction Endpoint**
+  - Design an endpoint for future wheat disease predictions.
+  - Prepare input schemas for spectral data.
+  - Define the expected prediction response structure.
+  - Plan integration between the backend API and trained machine-learning models.
