@@ -1458,3 +1458,71 @@ The primary objective of Day 1 was to establish the backend foundation of TerraS
   - Prepare input schemas for spectral data.
   - Define the expected prediction response structure.
   - Plan integration between the backend API and trained machine-learning models.
+
+
+  ## Day 18 – Project Documentation and Dashboard Overview
+
+### Tasks and Development Activities
+
+#### 1. Project Introduction
+
+- Prepared the introduction for TerraSpectra-AI.
+- Explained the purpose of smart agriculture and wheat disease detection.
+- Described the role of hyperspectral imaging and artificial intelligence in crop health analysis.
+
+#### 2. Hyperspectral Data Overview
+
+- Explained the differences between RGB and hyperspectral imaging.
+- Studied spectral information across multiple wavelengths.
+- Reviewed SWIR sample data and wheat leaf spectral characteristics.
+- Documented the importance of spectral reflectance in disease-related stress analysis.
+
+#### 3. Dashboard Development Overview
+
+- Documented the dashboard modules and their functionality.
+- Reviewed dataset information and SWIR image visualization.
+- Prepared the dashboard workflow for leaf coordinate visualization.
+- Described spectral graphs and model result visualization.
+
+#### 4. Frontend and Backend Integration
+
+- Documented the communication between React and FastAPI.
+- Reviewed the API-based data processing workflow.
+- Prepared the dashboard for future machine learning model integration.
+
+#### 5. AI Model Integration Planning
+
+- Reviewed the planned wheat disease detection model integration.
+- Prepared the dashboard structure for displaying prediction results.
+- Identified future requirements for explainable AI visualizations.
+
+### Technologies Used
+
+- Python
+- FastAPI
+- React.js
+- Pydantic
+- NumPy
+- Hyperspectral Imaging
+- Artificial Intelligence
+- REST API
+
+### Day 18 Development Outcome
+
+- Improved project documentation.
+- Documented the hyperspectral data analysis workflow.
+- Prepared the dashboard module overview.
+- Clarified frontend and backend responsibilities.
+- Established the roadmap for future AI model integration.
+
+### Next Steps
+
+- Improve spectral data visualizations.
+- Complete frontend and backend integration.
+- Integrate the trained machine learning model.
+- Test prediction results using sample hyperspectral data.
+- Improve dashboard usability and error handling.
+
+### Current Project Status
+
+The project currently focuses on controlled wheat-leaf hyperspectral samples. Model integration and prediction validation are ongoing development activities.
